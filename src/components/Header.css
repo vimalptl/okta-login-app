@@ -1,0 +1,17 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.header-left {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #3f51b5;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+}
